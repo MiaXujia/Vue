@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vue文本渲染方法</title>
+</head>
+<body>
+<!--view层 模板-->
+<div id="app">
+    <p>{{hello}}</p>
+<!--和下面一样-->
+    <p v-text = 'hello'></p>
+<!--输出html代码-->
+    <p v-html="world"></p>
+</div>
+
+<!-- 1.导入Vue.js -->
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.21/dist/vue.min.js"></script>
+<script>
+    var vm = new Vue({
+        el:"#app",
+        data:{
+            hello:'<span>hello world!</span>',
+            world:'<span>hello vue!</span>'
+        }
+    })
+</script>
+</body>
+</html>

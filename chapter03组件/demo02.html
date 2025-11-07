@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>props属性传递参数</title>
+</head>
+<body>
+<!-- view层 模板 -->
+<div id="app">
+    <!--创建一个 todo-item 组件的实例,传递给组件中的值：props-->
+    <todo-item v-for="item in items" v-bind:todo="item"></todo-item>
+</div>
+
+<!-- 1.导入Vue.js -->
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.21/dist/vue.min.js"></script>
+<script>
+    // 定义一个名为"todo-item"的全局组件
+    Vue.component("todo-item",{
+        // 定义组件可以接收的属性(prop)
+        // 这个prop名叫做todo
+        props:["todo"],
+        // 组件的模板，使用{{todo}}显示传递过来的数据
+        template:'<li>{{todo}}</li>'
+    })
+
+    // 创建Vue实例
+    var vm = new Vue({
+        el:"#app", // 挂载到id为app的元素上
+        data:{
+            // 数据源，包含一个数组
+            items:["java","前端","Android","人工智能"]
+        }
+    })
+</script>
+</body>
+</html>

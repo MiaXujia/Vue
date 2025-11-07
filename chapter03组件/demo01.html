@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>自定义组件</title>
+</head>
+<!--
+Vue.component()：注册组件
+wxj：自定义组件的名字
+template：组件的模板
+-->
+<body>
+<!-- view层 模板 -->
+<div id="app">
+    <wxj></wxj>
+</div>
+
+<!-- 1.导入Vue.js -->
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.21/dist/vue.min.js"></script>
+<script>
+    //定义一个Vue组件
+    Vue.component("wxj",{
+        template:'<li>Hello</li>'
+    });
+
+    //实例化一个Vue
+    var vm = new Vue({
+        el:"#app"
+    });
+
+</script>
+</body>
+</html>

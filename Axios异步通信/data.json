@@ -1,0 +1,25 @@
+{
+  "name": "wxj",
+  "url": "https://github.com/MiaXujia",
+  "page": 1,
+  "isNonProfit": true,
+  "address": {
+    "street": "柳台大道",
+    "city": "四川成都",
+    "country": "中国"
+  },
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/MiaXujia"
+    },
+    {
+      "name": "bilibili",
+      "url": "https://www.bilibili.com/"
+    },
+    {
+      "name": "baidu",
+        "url": "https://www.baidu.com/"
+    }
+  ]
+}

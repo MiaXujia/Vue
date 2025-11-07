@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>多复选框</title>
+</head>
+<body>
+<!--view层-->
+<!--label中for的作用：无论选中字还是框都可以选中-->
+<!--如果没有for，那就只能选框-->
+<div id="app">
+    多复选框:
+    <input type="checkbox" id="jack" value="Jack" v-model="message">
+    &nbsp;&nbsp;  <!--不换行空格，这里是两个空格-->
+    <label for="jack">Jack</label>
+    <input type="checkbox" id="marry" value="Marry" v-model="message">
+    &nbsp;&nbsp;
+    <label for="marry">Marry</label>
+    <input type="checkbox" id="tom" value="Tom" v-model="message">
+    &nbsp;&nbsp;
+    <label>Tom</label>
+    <span>选中的值：{{message}}</span>
+</div>
+
+<!--导入vue.js-->
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.21/dist/vue.min.js"></script>
+<script>
+    var vm = new Vue({
+        el:"#app",
+        data:{
+            message: []
+        }
+    })
+</script>
+</body>
+</html>

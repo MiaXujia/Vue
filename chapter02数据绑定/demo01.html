@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>双向数据绑定</title>
+</head>
+<body>
+<!--view层 模板-->
+<div id="app">
+    输入的单行文本:<input type="text" v-model="message">{{message}}<br>
+    多行文本:<textarea name="" id="" cols="30" rows="10" v-model="msg"></textarea>
+    {{msg}}
+</div>
+
+<div id="app">
+
+</div>
+
+<!-- 1.导入Vue.js -->
+<script src="https://cdn.jsdelivr.net/npm/vue@2.5.21/dist/vue.min.js"></script>
+<script>
+    var vm = new Vue({
+        el:"#app",
+        data:{
+            message:"1234",
+            msg:"45465"
+        }
+    })
+</script>
+</body>
+</html>
